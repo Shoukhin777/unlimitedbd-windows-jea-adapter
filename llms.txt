@@ -1,0 +1,18 @@
+# UnlimitedBD Windows JEA Adapter
+
+> Create a fixed read-only Windows service-status request and an original JEA role-capability template restricting Get-Service to operator-approved names.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Operator-approved service allowlist and requested service; optional PowerShell role-capability template generation.
+
+Outputs: Structured read-only request and constrained role-capability source.
+
+Limits: Does not configure WinRM, create sessions, deploy JEA endpoints or grant access. Operator must review role capability, endpoint configuration, account rights and actual command visibility. No shell or arbitrary command parameters.

@@ -1,0 +1,7 @@
+{
+  "allowed_services": [
+    "DemoService",
+    "DemoWorker"
+  ],
+  "requested_service": "DemoService"
+}

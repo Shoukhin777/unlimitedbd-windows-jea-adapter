@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-windows-jea-adapter",
+  "title": "UnlimitedBD Windows JEA Adapter",
+  "summary": "Create a fixed read-only Windows service-status request and an original JEA role-capability template restricting Get-Service to operator-approved names.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Operator-approved service allowlist and requested service; optional PowerShell role-capability template generation.",
+    "outputs": "Structured read-only request and constrained role-capability source.",
+    "limitations": "Does not configure WinRM, create sessions, deploy JEA endpoints or grant access. Operator must review role capability, endpoint configuration, account rights and actual command visibility. No shell or arbitrary command parameters."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "windows",
+    "powershell",
+    "jea",
+    "least-privilege",
+    "administration",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Windows",
+    "#Powershell",
+    "#Jea",
+    "#LeastPrivilege",
+    "#Administration",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Create a fixed read-only Windows service-status request and an original JEA role-capability template restricting Get-Service to operator-approved names. Inputs: Operator-approved service allowlist and requested service; optional PowerShell role-capability template generation. Outputs: Structured read-only request and constrained role-capability source. Limits: Does not configure WinRM, create sessions, deploy JEA endpoints or grant access. Operator must review role capability, endpoint configuration, account rights and actual command visibility. No shell or arbitrary command parameters.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
